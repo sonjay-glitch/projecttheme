@@ -508,7 +508,7 @@
   width: 100%;
   box-sizing: border-box;
   padding: 0 clamp(1.5rem, 6.875vw, 8.25rem);
-  background: var(--black-1000);
+  background: var(--background-default-default);
   color: var(--text-default-default);
 }
 
@@ -528,7 +528,7 @@
   padding: clamp(0.875rem, 3vw, 3.125rem);
   border: clamp(3px, 0.55vw, 10px) solid var(--brand-500);
   border-radius: clamp(12px, 2.2vw, 40px);
-  background: var(--background-default-default);
+  background: var(--background-default-secondary);
 }
 
 .concert-card__venue {
@@ -558,6 +558,7 @@
   font-size: clamp(1rem, 2.2vw, 2.4rem);
   line-height: 0.95;
   text-transform: uppercase;
+  letter-spacing: 3px;
 }
 
 .concert-card__details {
@@ -606,7 +607,7 @@
   width: 100%;
   box-sizing: border-box;
   padding: 0 clamp(1.5rem, 6.875vw, 8.25rem);
-  background: var(--black-1000);
+  background: var(--background-default-default);
   color: var(--text-default-default);
 }
 
@@ -626,7 +627,7 @@
   padding: clamp(0.875rem, 3vw, 3.125rem);
   border: clamp(3px, 0.55vw, 10px) solid var(--border-brand-default);
   border-radius: clamp(12px, 2.2vw, 40px);
-  background: var(--background-default-default);
+  background: var(--background-default-secondary);
 }
 
 .clubs-card__venue {
@@ -656,6 +657,7 @@
   font-size: clamp(1rem, 2.2vw, 2.4rem);
   line-height: 0.95;
   text-transform: uppercase;
+  letter-spacing: 3px;
 }
 
 .clubs-card__details {

@@ -124,10 +124,10 @@
   --background-danger-secondary-hover: var(--red-300);
   --background-danger-tertiary: var(--red-100);
   --background-danger-tertiary-hover: var(--red-200);
-  --background-default-default: var(--gray-800);
+  --background-default-default: var(--gray-700);
   --background-default-default-hover: var(--gray-600);
-  --background-default-secondary: var(--gray-700);
-  --background-default-secondary-hover: var(--gray-500);
+  --background-default-secondary: var(--gray-900);
+  --background-default-secondary-hover: var(--gray-700);
   --background-default-tertiary: var(--gray-600);
   --background-default-tertiary-hover: var(--gray-400);
   --background-disabled-default: var(--gray-300);
@@ -323,7 +323,7 @@
   --body-font-family: var(--family-serif);
   --body-font-style-italic: var(--weight-regular-italic);
   --code-font-family: var(--family-mono);
-  --heading-font-family: var(--family-sans);
+  --heading-font-family: var(--family-sans); 
   --subheading-font-family: var(--family-mono);
   --subtitle-font-family: var(--family-sans);
   --title-hero-font-family: var(--family-sans);
