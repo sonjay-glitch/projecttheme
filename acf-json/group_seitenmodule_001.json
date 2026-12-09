@@ -2461,6 +2461,229 @@
                     "acfe_flexible_settings_size": false,
                     "acfe_flexible_modal_edit_size": false
                 },
+                "layout_rebellion_to_resistance": {
+                    "key": "layout_rebellion_to_resistance",
+                    "name": "rebellion_to_resistance",
+                    "label": "Rebellion to Resistance",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_rebellion_title",
+                            "label": "Title",
+                            "name": "title",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "FROM REBELLION TO RESISTANCE",
+                            "maxlength": "",
+                            "allow_in_bindings": 0,
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_rebellion_intro_image",
+                            "label": "Introduction image",
+                            "name": "intro_image",
+                            "aria-label": "",
+                            "type": "image",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "uploader": "",
+                            "return_format": "id",
+                            "library": "all",
+                            "acfe_thumbnail": 0,
+                            "min_width": "",
+                            "min_height": "",
+                            "min_size": "",
+                            "max_width": "",
+                            "max_height": "",
+                            "max_size": "",
+                            "mime_types": "",
+                            "allow_in_bindings": 0,
+                            "preview_size": "medium"
+                        },
+                        {
+                            "key": "field_rebellion_intro_text",
+                            "label": "Introduction",
+                            "name": "intro_text",
+                            "aria-label": "",
+                            "type": "wysiwyg",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "<p>Punk emerged in the mid-1970s as a reaction against mainstream culture, political frustration, and the idea that music had to be polished, expensive, or technically perfect. In the US and the UK, young people turned to raw sounds, aggressive guitars, and direct lyrics to express their anger, boredom, and desire for change. Bands like the Ramones, Sex Pistols, and The Clash helped shape a movement that challenged the rules of music and society alike.</p>",
+                            "allow_in_bindings": 0,
+                            "tabs": "all",
+                            "toolbar": "full",
+                            "media_upload": 0,
+                            "delay": 0
+                        },
+                        {
+                            "key": "field_rebellion_attitude_text",
+                            "label": "Punk attitude",
+                            "name": "attitude_text",
+                            "aria-label": "",
+                            "type": "wysiwyg",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "<p>But punk was never just about the sound. It was an attitude. You didn't need expensive equipment, a record deal, or anyone's permission to start something. People started their own bands, printed zines, organized gigs, customized their clothes, and built communities outside the mainstream. The DIY ethos became central to punk culture.</p>",
+                            "allow_in_bindings": 0,
+                            "tabs": "all",
+                            "toolbar": "full",
+                            "media_upload": 0,
+                            "delay": 0
+                        },
+                        {
+                            "key": "field_rebellion_subgenres_text",
+                            "label": "Punk subgenres",
+                            "name": "subgenres_text",
+                            "aria-label": "",
+                            "type": "wysiwyg",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "<p>Over time, punk evolved into countless subgenres. Hardcore pushed the music to faster, heavier extremes, while anarcho-punk connected it with political activism. Riot grrrl challenged sexism and brought feminist voices to the forefront, while post-punk explored darker, more experimental sounds.</p>",
+                            "allow_in_bindings": 0,
+                            "tabs": "all",
+                            "toolbar": "full",
+                            "media_upload": 0,
+                            "delay": 0
+                        },
+                        {
+                            "key": "field_rebellion_feature_image",
+                            "label": "Feature image",
+                            "name": "feature_image",
+                            "aria-label": "",
+                            "type": "image",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "uploader": "",
+                            "return_format": "id",
+                            "library": "all",
+                            "acfe_thumbnail": 0,
+                            "min_width": "",
+                            "min_height": "",
+                            "min_size": "",
+                            "max_width": "",
+                            "max_height": "",
+                            "max_size": "",
+                            "mime_types": "",
+                            "allow_in_bindings": 0,
+                            "preview_size": "medium"
+                        },
+                        {
+                            "key": "field_rebellion_today_title",
+                            "label": "Today heading",
+                            "name": "today_title",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "So, what does punk mean today?",
+                            "maxlength": "",
+                            "allow_in_bindings": 0,
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_rebellion_today_text",
+                            "label": "Today text",
+                            "name": "today_text",
+                            "aria-label": "",
+                            "type": "wysiwyg",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "<p>Punk continues to evolve, but its spirit remains: question authority, challenge conformity, and create instead of waiting for permission. From basement gigs to independent collectives, local scenes survive through the people who support them. Punk isn't a uniform or a competition over who's the most authentic; it's about freedom, resistance, creativity, and choice.</p>",
+                            "allow_in_bindings": 0,
+                            "tabs": "all",
+                            "toolbar": "full",
+                            "media_upload": 0,
+                            "delay": 0
+                        },
+                        {
+                            "key": "field_rebellion_statement",
+                            "label": "Closing statement",
+                            "name": "statement",
+                            "aria-label": "",
+                            "type": "textarea",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "The world doesn't need more people following the rules. It needs people willing to question them.",
+                            "maxlength": "",
+                            "allow_in_bindings": 0,
+                            "rows": 3,
+                            "placeholder": "",
+                            "new_lines": ""
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_category": [
+                        "Inhalt"
+                    ],
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false
+                },
                 "layout_6af43fde1689c": {
                     "key": "layout_6af43fde1689c",
                     "name": "project_highlight",
@@ -2612,5 +2835,5 @@
             "json"
         ]
     },
-    "modified": 1796813575
+    "modified": 1796815690
 }

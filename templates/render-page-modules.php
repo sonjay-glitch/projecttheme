@@ -12,7 +12,7 @@ while (have_rows('page_modules')) : the_row();
 
   // Section-Optionen 
   $row_layout = get_row_layout();
-  $full_width_layout = in_array($row_layout, ['hero_basic', 'image_left_text_right', 'concerts', 'club_events', 'where_to_go', 'respect'], true);
+  $full_width_layout = in_array($row_layout, ['hero_basic', 'image_left_text_right', 'concerts', 'club_events', 'where_to_go', 'respect', 'rebellion_to_resistance'], true);
   $opts = [
     'name'       => $row_layout,
     'container'  => $full_width_layout ? 'none' : (get_sub_field('container') ?: 'container-lg'),
@@ -103,6 +103,9 @@ while (have_rows('page_modules')) : the_row();
 
     case 'respect':
       get_template_part('template-parts/flex/layout', 'respect'); break;
+
+    case 'rebellion_to_resistance':
+      get_template_part('template-parts/flex/layout', 'rebellion-to-resistance'); break;
   }
 
   if (function_exists('section_close')) {
