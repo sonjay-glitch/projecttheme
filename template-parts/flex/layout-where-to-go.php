@@ -38,14 +38,7 @@ $categories = get_sub_field('categories') ?: [];
             $target      = is_array($link) && !empty($link['target']) ? $link['target'] : '_self';
           ?>
             <article class="where-to-go__card">
-              <?php if ($url) : ?>
-                <a class="where-to-go__card-link"
-                   href="<?php echo esc_url($url); ?>"
-                   target="<?php echo esc_attr($target); ?>"
-                   <?php echo $target === '_blank' ? 'rel="noopener noreferrer"' : ''; ?>>
-              <?php else : ?>
-                <div class="where-to-go__card-content">
-              <?php endif; ?>
+              <div class="where-to-go__card-content">
                 <div class="where-to-go__copy">
                   <?php if ($place_title) : ?>
                     <h3 class="where-to-go__place-title"><?php echo esc_html($place_title); ?></h3>
@@ -53,6 +46,15 @@ $categories = get_sub_field('categories') ?: [];
 
                   <?php if ($description) : ?>
                     <div class="where-to-go__description"><?php echo wp_kses_post($description); ?></div>
+                  <?php endif; ?>
+
+                  <?php if ($url) : ?>
+                    <a class="where-to-go__visit-link"
+                       href="<?php echo esc_url($url); ?>"
+                       target="<?php echo esc_attr($target); ?>"
+                       <?php echo $target === '_blank' ? 'rel="noopener noreferrer"' : ''; ?>>
+                      <?php echo esc_html__('visit website >', 'projecttheme'); ?>
+                    </a>
                   <?php endif; ?>
                 </div>
 
@@ -63,11 +65,7 @@ $categories = get_sub_field('categories') ?: [];
                     'decoding' => 'async',
                   ]); ?>
                 <?php endif; ?>
-              <?php if ($url) : ?>
-                </a>
-              <?php else : ?>
-                </div>
-              <?php endif; ?>
+              </div>
             </article>
           <?php endforeach; ?>
         </div>

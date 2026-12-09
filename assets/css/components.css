@@ -768,7 +768,6 @@
     repeating-linear-gradient(125deg, transparent 0 7px, var(--white-100) 8px, transparent 9px);
 }
 
-.where-to-go__card-link,
 .where-to-go__card-content {
   display: grid;
   min-height: 100%;
@@ -778,13 +777,35 @@
   color: inherit;
 }
 
-.where-to-go__card-link:hover,
-.where-to-go__card-link:focus {
-  color: inherit;
+.where-to-go__visit-link {
+  display: inline-flex;
+  min-width: fit-content;
+  min-height: fit-content;
+  box-sizing: border-box;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1.25rem;
+  padding: 0 24px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--background-brand-default);
+  color: var(--text-brand-on-brand);
+  font-family: var(--subheading-font-family);
+  font-size: var(--body-size-large);
+  font-weight: var(--subheading-font-weight);
+  line-height: 120%;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.2s ease-in-out;
 }
 
-.where-to-go__card-link:focus-visible {
-  outline: 2px solid var(--text-default-secondary);
+.where-to-go__visit-link:hover {
+  background: var(--background-brand-hover);
+  color: var(--text-brand-on-brand);
+}
+
+.where-to-go__visit-link:focus-visible {
+  outline: 2px solid var(--text-default-default);
   outline-offset: 4px;
 }
 
@@ -933,7 +954,6 @@
     padding: 1.5rem;
   }
 
-  .where-to-go__card-link,
   .where-to-go__card-content {
     grid-template-columns: minmax(0, 1fr);
     gap: 1.25rem;
