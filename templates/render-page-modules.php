@@ -12,7 +12,7 @@ while (have_rows('page_modules')) : the_row();
 
   // Section-Optionen 
   $row_layout = get_row_layout();
-  $full_width_layout = in_array($row_layout, ['hero_basic', 'image_left_text_right', 'concerts', 'club_events'], true);
+  $full_width_layout = in_array($row_layout, ['hero_basic', 'image_left_text_right', 'concerts', 'club_events', 'where_to_go'], true);
   $opts = [
     'name'       => $row_layout,
     'container'  => $full_width_layout ? 'none' : (get_sub_field('container') ?: 'container-lg'),
@@ -97,6 +97,9 @@ while (have_rows('page_modules')) : the_row();
 
     case 'about_punk':
       get_template_part('template-parts/flex/layout', 'about-punk'); break;
+
+    case 'where_to_go':
+      get_template_part('template-parts/flex/layout', 'where-to-go'); break;
   }
 
   if (function_exists('section_close')) {

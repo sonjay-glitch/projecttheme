@@ -304,7 +304,7 @@
   --heading-size-small: var(--scale-04);
   --heading-size-base: var(--scale-05);
   --heading-size-large: var(--scale-06);
-  --heading-font-weight: var(--weight-semibold);
+  --heading-font-weight: var(--weight-regular);
   --subheading-size-small: var(--scale-07);
   --subheading-size-medium: var(--scale-08);
   --subheading-size-large: var(--scale-11);
@@ -314,11 +314,11 @@
   --subtitle-size-large: var(--scale-07);
   --subtitle-font-weight: var(--weight-regular);
   --title-hero-size: var(--scale-10);
-  --title-hero-font-weight: var(--weight-bold);
+  --title-hero-font-weight: var(--weight-regular);
   --title-page-size-small: var(--scale-07);
   --title-page-size-base: var(--scale-08);
   --title-page-size-large: var(--scale-09);
-  --title-page-font-weight: var(--weight-bold);
+  --title-page-font-weight: var(--weight-regular);
   /* string */
   --body-font-family: var(--family-serif);
   --body-font-style-italic: var(--weight-regular-italic);

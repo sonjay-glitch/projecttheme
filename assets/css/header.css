@@ -79,7 +79,8 @@
   font-family: var(--heading-font-family);
   font-size: var(--heading-size-base);
   font-weight: var(--heading-font-weight);
-  line-height: 1;
+  line-height: 120%;
+  letter-spacing: 0.11em;
 }
 
 .header-module__nav {
@@ -102,7 +103,8 @@
   color: var(--text-default-default);
   font-family: var(--heading-font-family);
   font-size: clamp(1.05rem, 1.35vw, 1.35rem);
-  line-height: 1;
+  line-height: 120%;
+  letter-spacing: 0.11em;
   text-align: center;
   text-transform: uppercase;
   white-space: nowrap;
