@@ -23,6 +23,9 @@
           type="button"
           aria-controls="menu-main"
           aria-expanded="false"
+          aria-label="<?php esc_attr_e( 'Open menu', 'textdomaintomodify' ); ?>"
+          data-open-label="<?php esc_attr_e( 'Open menu', 'textdomaintomodify' ); ?>"
+          data-close-label="<?php esc_attr_e( 'Close menu', 'textdomaintomodify' ); ?>"
         >
           <span class="menu-toggle-label"><?php esc_html_e( 'Menu', 'textdomaintomodify' ); ?></span>
           <span class="menu-toggle-icon" aria-hidden="true">

@@ -2,24 +2,28 @@
  * Header
  */
 .site-header {
-  background-color: var(--background-default-default);
+  min-height: 109px;
+  box-sizing: border-box;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  position: fixed;
+  gap: clamp(2rem, 3.6vw, 3rem);
+  position: relative;
   width: 100%;
   z-index: 1000;
-  top: 0;
-  left: 0;
-  padding: 1rem;
+  padding: 0 clamp(1.25rem, 2.78vw, 2.5rem);
+  background-color: var(--gray-800);
 }
 
+.site-branding {
+  display: flex;
+  flex: 0 0 49px;
+  align-items: center;
+}
 
-@media (min-width: 767px) {
-  .site-header {
-    position: relative;
-    padding: 2rem 3rem;
-  }
+.site-branding a {
+  display: inline-flex;
+  align-items: center;
 }
 
 .site-title {
@@ -28,14 +32,9 @@
 
 .site-logo {
   display: block;
-  width: min(100%, 180px);
-  height: auto;
-}
-
-@media (min-width: 767px) {
-  .site-logo {
-    width: min(100%, 283px);
-  }
+  width: 49px;
+  height: 49px;
+  object-fit: contain;
 }
 
 .header-module {
@@ -117,6 +116,17 @@
 }
 
 @media (max-width: 767px) {
+  .site-header {
+    height: 84px;
+    min-height: 84px;
+    padding: 0 20px;
+  }
+
+  .site-branding {
+    position: relative;
+    z-index: 1002;
+  }
+
   .header-module__inner {
     min-height: 88px;
     grid-template-columns: auto minmax(0, 1fr);
