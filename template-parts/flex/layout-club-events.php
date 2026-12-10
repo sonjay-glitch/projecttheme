@@ -7,8 +7,13 @@ $club_events = get_sub_field('club_events');
 if (!is_array($club_events) || !$club_events) {
   return;
 }
+$section_title = get_sub_field('title');
 ?>
 <div class="clubs-section">
+  <?php if ($section_title): ?>
+    <h2 class="clubs-section__title"><?php echo esc_html($section_title); ?></h2>
+  <?php endif; ?>
+
   <div class="clubs-grid">
     <?php foreach ($club_events as $event): ?>
       <?php
@@ -29,7 +34,7 @@ if (!is_array($club_events) || !$club_events) {
         <?php endif; ?>
 
         <?php if ($artist): ?>
-          <h2 class="clubs-card__artist"><?php echo esc_html($artist); ?></h2>
+          <h3 class="clubs-card__artist"><?php echo esc_html($artist); ?></h3>
         <?php endif; ?>
 
         <?php if ($genre || $location): ?>

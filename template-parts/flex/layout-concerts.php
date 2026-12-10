@@ -7,8 +7,18 @@ $concerts = get_sub_field('concerts');
 if (!is_array($concerts) || !$concerts) {
   return;
 }
+$page_title    = get_sub_field('page_title');
+$section_title = get_sub_field('title');
 ?>
 <div class="concerts-section">
+  <?php if ($page_title): ?>
+    <h1 class="concerts-section__page-title"><?php echo esc_html($page_title); ?></h1>
+  <?php endif; ?>
+
+  <?php if ($section_title): ?>
+    <h2 class="concerts-section__title"><?php echo esc_html($section_title); ?></h2>
+  <?php endif; ?>
+
   <div class="concerts-grid">
     <?php foreach ($concerts as $concert): ?>
       <?php
@@ -29,7 +39,7 @@ if (!is_array($concerts) || !$concerts) {
         <?php endif; ?>
 
         <?php if ($artist): ?>
-          <h2 class="concert-card__artist"><?php echo esc_html($artist); ?></h2>
+          <h3 class="concert-card__artist"><?php echo esc_html($artist); ?></h3>
         <?php endif; ?>
 
         <?php if ($genre || $location): ?>

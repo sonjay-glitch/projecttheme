@@ -9,12 +9,14 @@ $feature_image_url = $feature_image_id ? wp_get_attachment_image_url($feature_im
 $feature_image_alt = $feature_image_id ? (get_post_meta($feature_image_id, '_wp_attachment_image_alt', true) ?: get_the_title($feature_image_id)) : '';
 $today_title = get_sub_field('today_title') ?: __('So, what does punk mean today?', 'projecttheme');
 $today_text = get_sub_field('today_text') ?: "<p>Punk continues to evolve, but its spirit remains: question authority, challenge conformity, and create instead of waiting for permission. From basement gigs to independent collectives, local scenes survive through the people who support them. Punk isn't a uniform or a competition over who's the most authentic; it's about freedom, resistance, creativity, and choice.</p>";
+$toggle_id = wp_unique_id('rtr-more-');
 $statement = get_sub_field('statement') ?: __("The world doesn't need more people following the rules. It needs people willing to question them.", 'projecttheme');
 ?>
 <div class="rebellion-to-resistance">
   <div class="rebellion-to-resistance__inner">
     <h2 class="rebellion-to-resistance__title"><?php echo esc_html($title); ?></h2>
 
+    <div class="rebellion-to-resistance__main">
     <div class="rebellion-to-resistance__intro<?php echo $intro_image_id ? '' : ' rebellion-to-resistance__intro--no-image'; ?>">
       <?php if ($intro_image_id) : ?>
         <?php echo wp_get_attachment_image($intro_image_id, 'large', false, [
@@ -29,6 +31,7 @@ $statement = get_sub_field('statement') ?: __("The world doesn't need more peopl
     </div>
 
     <div class="rebellion-to-resistance__body<?php echo $feature_image_url ? '' : ' rebellion-to-resistance__body--no-image'; ?>">
+      <input type="checkbox" id="<?php echo esc_attr($toggle_id); ?>" class="rebellion-to-resistance__toggle">
       <div class="rebellion-to-resistance__copy rebellion-to-resistance__copy--body">
         <?php echo wp_kses_post($attitude_text); ?>
         <?php echo wp_kses_post($subgenres_text); ?>
@@ -40,6 +43,10 @@ $statement = get_sub_field('statement') ?: __("The world doesn't need more peopl
           </div>
         </div>
       </div>
+      <label class="rebellion-to-resistance__more" for="<?php echo esc_attr($toggle_id); ?>">
+        <span class="rebellion-to-resistance__more-open"><?php esc_html_e('Read more', 'projecttheme'); ?></span>
+        <span class="rebellion-to-resistance__more-close"><?php esc_html_e('Read less', 'projecttheme'); ?></span>
+      </label>
       <?php if ($feature_image_url) : ?>
         <div class="rebellion-to-resistance__image rebellion-to-resistance__image--feature"
              role="img"
@@ -51,5 +58,6 @@ $statement = get_sub_field('statement') ?: __("The world doesn't need more peopl
     <?php if ($statement) : ?>
       <p class="rebellion-to-resistance__statement"><?php echo esc_html($statement); ?></p>
     <?php endif; ?>
+    </div><!-- /.rebellion-to-resistance__main -->
   </div>
 </div>

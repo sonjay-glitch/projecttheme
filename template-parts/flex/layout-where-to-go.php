@@ -1,7 +1,7 @@
 <?php
 /**
  * Where to go directory
- * ACF fields: title, categories (category_title, locations)
+ * ACF fields: title, categories (category_title, locations: place_title, address, description, image, link)
  */
 
 $title      = get_sub_field('title') ?: __('Where to go', 'projecttheme');
@@ -31,6 +31,7 @@ $categories = get_sub_field('categories') ?: [];
         <div class="where-to-go__grid">
           <?php foreach ($locations as $location) :
             $place_title = $location['place_title'] ?? '';
+            $address     = $location['address'] ?? '';
             $description = $location['description'] ?? '';
             $image_id    = $location['image'] ?? 0;
             $link        = $location['link'] ?? [];
@@ -44,6 +45,10 @@ $categories = get_sub_field('categories') ?: [];
                     <h3 class="where-to-go__place-title"><?php echo esc_html($place_title); ?></h3>
                   <?php endif; ?>
 
+                  <?php if ($address) : ?>
+                    <p class="where-to-go__address"><?php echo esc_html($address); ?></p>
+                  <?php endif; ?>
+
                   <?php if ($description) : ?>
                     <div class="where-to-go__description"><?php echo wp_kses_post($description); ?></div>
                   <?php endif; ?>
@@ -53,7 +58,7 @@ $categories = get_sub_field('categories') ?: [];
                        href="<?php echo esc_url($url); ?>"
                        target="<?php echo esc_attr($target); ?>"
                        <?php echo $target === '_blank' ? 'rel="noopener noreferrer"' : ''; ?>>
-                      <?php echo esc_html__('visit website >', 'projecttheme'); ?>
+                      <?php echo esc_html__('Website >', 'projecttheme'); ?>
                     </a>
                   <?php endif; ?>
                 </div>

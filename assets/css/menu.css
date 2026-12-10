@@ -18,9 +18,9 @@
 #site-navigation .main-menu {
   list-style: none;
   display: flex;
-  justify-content: center;
+  justify-content: space-between;
   align-items: center;
-  gap: 48px;
+  gap: 0;
   padding: 0;
   margin: 0;
 }
@@ -31,15 +31,15 @@
 
 #site-navigation .main-menu li a {
   display: flex;
-  min-height: 52px;
+  min-height: 48px;
   box-sizing: border-box;
   align-items: center;
   justify-content: center;
-  padding: 12px clamp(8px, 1.95vw, 28px);
-  border-radius: 3px;
+  padding: 12px clamp(12px, 2.6vw, 38px);
+  border-radius: 4px;
   color: var(--text-default-default);
   font-family: var(--heading-font-family);
-  font-size: clamp(1rem, 1.35vw, 1.3rem);
+  font-size: clamp(1rem, 1.6vw, 1.3rem);
   font-weight: var(--heading-font-weight);
   line-height: 120%;
   letter-spacing: 0.11em;
@@ -55,7 +55,8 @@
 #site-navigation .main-menu li.current_page_item > a,
 #site-navigation .main-menu li.current-menu-ancestor > a,
 #site-navigation .main-menu li a[aria-current="page"] {
-  background-color: var(--gray-700);
+  background-color: var(--gray-600);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
   color: var(--brand-200);
 }
 
