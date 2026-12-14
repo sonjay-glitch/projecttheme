@@ -2,10 +2,12 @@
  * Base
  */
 *,
+*,
 *:hover,
 *:focus {
   outline: 0;
 }
+
 
 .transition {
   transition: 0.2s ease-in-out;
