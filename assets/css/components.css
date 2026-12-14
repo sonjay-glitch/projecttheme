@@ -134,14 +134,18 @@
 
 .about-section,
 .text-image-section {
-  width: 100%;
+  position: relative;
+  top: auto;
+  left: auto;
+  transform: none;
   display: grid;
   align-items: center;
-  justify-content: stretch;
-  column-gap: 216px;
   box-sizing: border-box;
-  margin: 0 auto;
-  padding: 64px;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: clamp(48px, 6vw, 96px) clamp(24px, 9vw, 140px);
+  column-gap: clamp(48px, 10vw, 216px);
   background: var(--gray-800);
   color: var(--text-default-default);
 }
@@ -488,17 +492,16 @@
 .clubs-section {
   width: 100%;
   box-sizing: border-box;
-  padding: 0 4.4vw 3rem;
+  padding: clamp(1.5rem, 3.6vw, 3.25rem) 4.4vw 3rem;
   background: var(--gray-700);
   color: var(--text-default-default);
 }
 
 .concerts-section__page-title {
-  margin: 0;
-  padding: 5vw 0 0;
+  margin: 0 0 clamp(1.5rem, 3vw, 3rem);
   color: var(--text-default-default);
   font-family: var(--title-page-font-family);
-  font-size: clamp(2.5rem, 11.25vw, 9rem);
+  font-size: clamp(2.25rem, 11.25vw, 9rem);
   font-weight: var(--title-page-font-weight);
   line-height: 120%;
   letter-spacing: var(--tracking-wide);
@@ -508,10 +511,10 @@
 
 .concerts-section__title,
 .clubs-section__title {
-  margin: 0;
-  padding: 2.4vw 0 4.9vw;
+  margin: 0 0 clamp(0.5rem, 2.5vw, 2.5rem);
+  color: var(--text-default-secondary);
   font-family: var(--heading-font-family);
-  font-size: clamp(1.25rem, 2.1vw, 2rem);
+  font-size: clamp(1.1rem, 2.1vw, 1.9rem);
   font-weight: var(--heading-font-weight);
   line-height: 120%;
   letter-spacing: var(--tracking-tight);
@@ -519,11 +522,7 @@
 }
 
 .concerts-section__title {
-  color: var(--brand-500);
-}
-
-.clubs-section__title {
-  color: var(--brand-200);
+  color: var(--text-brand-secondary);
 }
 
 .concerts-grid,
@@ -627,24 +626,31 @@
   }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 700px) {
   .concerts-section,
   .clubs-section {
-    padding: 0 18px 2rem;
+    padding-right: 18px;
+    padding-left: 18px;
   }
 
   .concerts-section__page-title {
-    padding-top: 1.1rem;
-    font-size: 12vw;
+    margin-bottom: 1rem;
     line-height: 1.1;
-    letter-spacing: 0;
+    letter-spacing: 0.05em;
   }
 
   .concerts-section__title,
   .clubs-section__title {
-    padding: 1rem 0 1.25rem;
-    font-size: 1.2rem;
+    margin-bottom: 1.25rem;
+    font-size: 1.15rem;
     letter-spacing: var(--tracking-wide);
+  }
+}
+
+@media (max-width: 600px) {
+  .concerts-section,
+  .clubs-section {
+    padding: 1.5rem 18px 2rem;
   }
 
   .concerts-grid,
