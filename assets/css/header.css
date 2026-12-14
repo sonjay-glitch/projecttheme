@@ -16,6 +16,14 @@
   border-bottom: 1px solid var(--gray-100);
 }
 
+body.home .site-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: transparent;
+  border-bottom: 0;
+}
+
 .site-branding {
   display: flex;
   flex: 0 0 auto;

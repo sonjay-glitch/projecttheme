@@ -10,6 +10,10 @@ $text = get_sub_field('text');
 $heading_tag = apply_filters('theme_hero_basic_heading_tag', 'h1');
 ?>
 <div class="hero-basic">
+  <video class="hero-basic__video" autoplay muted loop playsinline preload="metadata" aria-hidden="true">
+    <source src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/Background-Hero.mp4' ); ?>" type="video/mp4">
+  </video>
+
   <div class="hero-basic__content">
     <div class="hero-basic__headlines">
       <?php if ($title): ?>
