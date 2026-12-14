@@ -758,12 +758,11 @@ body.home .hero-basic {
 .impressum__heading {
   margin: 0 0 clamp(0.5rem, 2vw, 1.25rem);
   color: var(--text-default-secondary);
-  font-family: var(--heading-font-family);
-  font-size: clamp(1.1rem, 2.1vw, 1.9rem);
-  font-weight: var(--heading-font-weight);
+  font-family: var(--subheading-font-family);
+  font-size: var(--subheading-size-medium);
+  font-weight: var(--subheading-font-weight);
   line-height: 120%;
   letter-spacing: var(--tracking-tight);
-  text-transform: uppercase;
 }
 
 .privacy-policy__text,
@@ -790,7 +789,7 @@ body.home .hero-basic {
   .privacy-policy__heading,
   .impressum__heading {
     margin-bottom: 1.25rem;
-    font-size: 1.15rem;
+    font-size: var(--heading-size-base);
     letter-spacing: var(--tracking-wide);
   }
 }
@@ -1356,7 +1355,7 @@ body.home .hero-basic {
 
   .rebellion-to-resistance__image--feature {
     width: min(100%, 300px);
-    justify-self: end;
+    justify-self: center;
     margin-top: 2.25rem;
     aspect-ratio: 0.75;
   }

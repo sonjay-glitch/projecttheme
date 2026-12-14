@@ -17,11 +17,39 @@ footer .footer-content {
   gap: 2rem;
 }
 
-@media (min-width: 767px) {
+@media (min-width: 768px) {
   footer .footer-content{
     flex-direction: row;
     padding: 4rem 0 6rem;
     gap: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  footer .footer-content {
+    align-items: stretch;
+    padding: 2rem clamp(1.5rem, 8.5vw, 3.5rem);
+    gap: 0;
+  }
+
+  footer .footer-logo .site-branding__text {
+    text-transform: uppercase;
+  }
+
+  footer .footer-meta {
+    align-self: stretch;
+    margin-top: 4rem;
+    gap: 1rem;
+  }
+
+  footer .footer-meta .menu-footer-container {
+    width: 100%;
+  }
+
+  #menu-footer {
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 1rem;
   }
 }
 
