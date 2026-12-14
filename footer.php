@@ -11,10 +11,18 @@
           <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/logo.svg' ); ?>" alt="<?php esc_attr_e( 'Logo', 'textdomaintomodify' ); ?>">
         <?php endif; ?>
       </div>
-      <?php wp_nav_menu( array( 'theme_location' => 'menu-footer', 'menu_id' => 'menu-footer' ) ); ?>
       <div class="footer-text">
         <p> &copy; Sonja Göbl</p>
       </div>
+      <?php
+      wp_nav_menu(
+        array(
+          'theme_location'  => 'menu-footer',
+          'menu_id'         => 'menu-footer',
+          'container_class' => 'menu-footer-container',
+        )
+      );
+      ?>
     </div>
   </footer><!-- #colophon -->
 </div><!-- #page -->

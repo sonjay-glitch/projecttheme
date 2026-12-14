@@ -5,14 +5,14 @@
  */
 
 $logo_url  = get_template_directory_uri() . '/assets/images/logo.svg';
-$site_name = get_bloginfo( 'name' );
 ?>
-  <a href="<?php echo esc_url( home_url( '/' ) ); ?>" rel="home" aria-label="<?php echo esc_attr( $site_name ); ?>">
+  <a class="site-branding__link" href="<?php echo esc_url( home_url( '/' ) ); ?>" rel="home">
     <img
       class="site-logo"
       src="<?php echo esc_url( $logo_url ); ?>"
-      alt="<?php echo esc_attr( $site_name ); ?>"
+      alt=""
       width="49"
       height="49"
     >
+    <span class="site-branding__text"><?php esc_html_e( 'Graz, city of noises', 'textdomaintomodify' ); ?></span>
   </a>

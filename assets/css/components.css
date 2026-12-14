@@ -93,7 +93,7 @@
   margin: 24px 0 0 37%;
   color: var(--gray-200);
   font-family: var(--family-serif);
-  font-size: 0.8rem;
+  font-size: var(--body-size-medium);
   line-height: 22px;
 }
 
@@ -129,7 +129,7 @@
 }
 
 /*** Image left – text right (About / What's on) + text left – image right ***
- *  Start page sections: gray-800 bg, 484 x 350 image, 216px gap
+ *  Start page sections: gray-800 bg, 484 x 350 image, fluid gap
  */
 
 .about-section,
@@ -145,7 +145,7 @@
   max-width: none;
   margin: 0;
   padding: clamp(48px, 6vw, 96px) clamp(24px, 9vw, 140px);
-  column-gap: clamp(48px, 10vw, 216px);
+  column-gap: 0;
   background: var(--gray-800);
   color: var(--text-default-default);
 }
@@ -185,12 +185,24 @@
   max-width: 612px;
 }
 
+.about-section__content {
+  justify-self: end;
+}
+
+.about-section--whats-on .about-section__content {
+  justify-self: start;
+}
+
+.text-image-section__content {
+  justify-self: start;
+}
+
 .about-section__title,
 .text-image-section__title {
   margin: 0 0 20px;
   color: var(--gray-300);
   font-family: var(--subheading-font-family);
-  font-size: var(--subheading-size-small);
+  font-size: var(--subheading-size-large);
   font-weight: var(--subheading-font-weight);
   line-height: 1.1;
 }
@@ -198,7 +210,7 @@
 .about-section--whats-on .about-section__title {
   margin-bottom: 20px;
   font-family: var(--subheading-font-family);
-  font-size: var(--subheading-size-small);
+  font-size: var(--subheading-size-large);
   letter-spacing: 0;
   line-height: 1.1;
 }
@@ -209,7 +221,7 @@
   margin: 0;
   color: var(--gray-200);
   font-family: var(--body-font-family);
-  font-size: 0.8rem;
+  font-size: var(--body-size-medium);
   line-height: 22px;
 }
 
@@ -244,20 +256,23 @@
 }
 
 .about-section__cta,
-.text-image-section__cta {
+.text-image-section__cta,
+.where-to-go__visit-link {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: 174px;
+  min-width: 144px;
   min-height: 48px;
   margin-top: 28px;
   padding: 8px 24px;
   border-radius: 999px;
-  background: var(--cta-bg);
-  color: var(--gray-1000);
+  background-color: var(--background-brand-default);
+  color: var(--text-brand-on-brand);
   font-family: var(--subheading-font-family);
   font-size: var(--body-size-large);
   line-height: 120%;
+  text-align: center;
+  text-decoration: none;
   transition:
     background-color 0.2s ease-in-out,
     color 0.2s ease-in-out;
@@ -268,20 +283,15 @@
 }
 
 .about-section__cta:hover,
-.about-section__cta:focus,
+.about-section__cta:focus-visible,
 .text-image-section__cta:hover,
-.text-image-section__cta:focus {
-  background: var(--text-default-default);
-  color: var(--gray-900);
+.text-image-section__cta:focus-visible,
+.where-to-go__visit-link:hover,
+.where-to-go__visit-link:focus-visible {
+  background-color: var(--background-brand-hover);
 }
 
 @media (max-width: 1100px) {
-  .about-section,
-  .about-section--whats-on,
-  .text-image-section {
-    column-gap: 64px;
-  }
-
   .about-section {
     grid-template-columns: minmax(0, 484px) minmax(0, 1fr);
   }
@@ -331,8 +341,6 @@
 
   .about-section__cta,
   .text-image-section__cta {
-    min-width: 130px;
-    min-height: 40px;
     margin-top: 20px;
   }
 }
@@ -512,6 +520,7 @@
 .concerts-section__title,
 .clubs-section__title {
   margin: 0 0 clamp(0.5rem, 2.5vw, 2.5rem);
+  padding: 0 2.5vw;
   color: var(--text-default-secondary);
   font-family: var(--heading-font-family);
   font-size: clamp(1.1rem, 2.1vw, 1.9rem);
@@ -651,6 +660,12 @@
   .concerts-section,
   .clubs-section {
     padding: 1.5rem 18px 2rem;
+  }
+
+  .concerts-section__title,
+  .clubs-section__title {
+    padding-right: 7px;
+    padding-left: 7px;
   }
 
   .concerts-grid,
@@ -864,23 +879,8 @@
   margin: 0;
 }
 
-/* "Website >" is a plain text link in the design */
 .where-to-go__visit-link {
-  display: inline-block;
-  margin-top: 0;
-  padding: 0;
-  background: none;
-  color: var(--text-default-default);
-  font-family: var(--body-font-family);
-  font-size: clamp(0.65rem, 0.85vw, 0.8rem);
-  line-height: 1.5;
-  text-decoration: none;
-  transition: color 0.2s ease-in-out;
-}
-
-.where-to-go__visit-link:hover,
-.where-to-go__visit-link:focus-visible {
-  color: var(--brand-200);
+  margin-top: clamp(0.75rem, 1.4vw, 1.25rem);
 }
 
 .where-to-go__image {
@@ -935,8 +935,7 @@
     font-size: 0.7rem;
   }
 
-  .where-to-go__description,
-  .where-to-go__visit-link {
+  .where-to-go__description {
     font-size: 0.8rem;
   }
 

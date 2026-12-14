@@ -18,7 +18,7 @@
 #site-navigation .main-menu {
   list-style: none;
   display: flex;
-  justify-content: center;
+  justify-content: flex-end;
   align-items: center;
   gap: 100px;
   padding: 0;
@@ -38,9 +38,9 @@
   padding: 12px clamp(12px, 2.6vw, 38px);
   border-radius: 4px;
   color: var(--text-default-default);
-  font-family: var(--heading-font-family);
-  font-size: clamp(1rem, 1.6vw, 1.3rem);
-  font-weight: var(--heading-font-weight);
+  font-family: var(--subheading-font-family);
+  font-size: var(--scale-06);
+  font-weight: var(--subheading-font-weight);
   line-height: 120%;
   letter-spacing: 0.11em;
   text-align: center;
@@ -69,9 +69,17 @@
 #menu-footer {
   list-style: none;
   display: flex;
+  width: 100%;
+  justify-content: flex-end;
   padding: 0;
   margin: 0;
   gap: 20px;
+}
+
+footer .footer-content > .menu-footer-container {
+  display: flex;
+  flex: 1 1 auto;
+  justify-content: flex-end;
 }
 
 @media (max-width: 767px) {
@@ -142,6 +150,7 @@
   #site-navigation .main-menu {
     display: flex;
     flex-direction: column;
+    justify-content: flex-start;
     align-items: stretch;
     gap: 40px;
   }
@@ -155,7 +164,7 @@
     min-height: 48px;
     padding: 8px 0;
     font-size: var(--heading-size-base);
-    text-align: center;
+    text-align: right;
   }
 
   #site-navigation.is-open {
@@ -184,6 +193,11 @@
     left: 24px;
     display: block;
     width: auto;
+  }
+
+  footer .footer-content > .menu-footer-container {
+    flex: 0 0 auto;
+    width: 100%;
   }
 
   body.menu-open {
