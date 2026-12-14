@@ -53,6 +53,12 @@ while (have_rows('page_modules')) : the_row();
     case 'text_1col':
       get_template_part('template-parts/flex/layout', 'text-1col'); break;
 
+    case 'privacy_policy':
+      get_template_part('template-parts/flex/layout', 'privacy-policy'); break;
+
+    case 'impressum':
+      get_template_part('template-parts/flex/layout', 'impressum'); break;
+
     case 'text_2col':
       get_template_part('template-parts/flex/layout', 'text-2col'); break;
 
