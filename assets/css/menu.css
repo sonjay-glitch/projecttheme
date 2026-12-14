@@ -38,9 +38,9 @@
   padding: 12px clamp(12px, 2.6vw, 38px);
   border-radius: 4px;
   color: var(--text-default-default);
-  font-family: var(--subheading-font-family);
-  font-size: var(--scale-06);
-  font-weight: var(--subheading-font-weight);
+  font-family: var(--heading-font-family);
+  font-size: clamp(0.9rem, 1.3vw, 1.25rem);
+  font-weight: var(--heading-font-weight);
   line-height: 120%;
   letter-spacing: 0.11em;
   text-align: center;
@@ -69,17 +69,28 @@
 #menu-footer {
   list-style: none;
   display: flex;
-  width: 100%;
   justify-content: flex-end;
   padding: 0;
   margin: 0;
   gap: 20px;
 }
 
-footer .footer-content > .menu-footer-container {
+footer .footer-meta {
   display: flex;
-  flex: 1 1 auto;
+  flex-direction: column;
   justify-content: flex-end;
+  align-items: flex-end;
+  gap: 0.75rem;
+}
+
+footer .footer-meta .menu-footer-container {
+  display: flex;
+  justify-content: flex-end;
+}
+
+footer .footer-text p {
+  margin: 0;
+  text-align: right;
 }
 
 @media (max-width: 767px) {
@@ -163,7 +174,7 @@ footer .footer-content > .menu-footer-container {
     width: 100%;
     min-height: 48px;
     padding: 8px 0;
-    font-size: var(--heading-size-base);
+    font-size: 0.85rem;
     text-align: right;
   }
 
@@ -195,8 +206,7 @@ footer .footer-content > .menu-footer-container {
     width: auto;
   }
 
-  footer .footer-content > .menu-footer-container {
-    flex: 0 0 auto;
+  footer .footer-meta {
     width: 100%;
   }
 

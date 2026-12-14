@@ -8,21 +8,24 @@
         $logo_path = get_template_directory() . '/assets/images/logo.svg';
         if ( file_exists( $logo_path ) ) :
           ?>
-          <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/logo.svg' ); ?>" alt="<?php esc_attr_e( 'Logo', 'textdomaintomodify' ); ?>">
+          <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/logo.svg' ); ?>" alt="">
         <?php endif; ?>
+        <span class="site-branding__text"><?php esc_html_e( 'Graz, city of noises', 'textdomaintomodify' ); ?></span>
       </div>
-      <div class="footer-text">
-        <p> &copy; Sonja Göbl</p>
+      <div class="footer-meta">
+        <?php
+        wp_nav_menu(
+          array(
+            'theme_location'  => 'menu-footer',
+            'menu_id'         => 'menu-footer',
+            'container_class' => 'menu-footer-container',
+          )
+        );
+        ?>
+        <div class="footer-text">
+          <p> &copy; Sonja Göbl</p>
+        </div>
       </div>
-      <?php
-      wp_nav_menu(
-        array(
-          'theme_location'  => 'menu-footer',
-          'menu_id'         => 'menu-footer',
-          'container_class' => 'menu-footer-container',
-        )
-      );
-      ?>
     </div>
   </footer><!-- #colophon -->
 </div><!-- #page -->

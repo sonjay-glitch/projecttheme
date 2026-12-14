@@ -28,3 +28,9 @@ footer .footer-content {
 .footer-logo img {
   filter: brightness(0) invert(1);
 }
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
